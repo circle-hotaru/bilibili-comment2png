@@ -1,3 +1,5 @@
+
+
 # Bilibili 评论转图片神器
 
 供 Bilibili UP 主与观众互动，将 Bilibili 视频评论区的评论转换成 PNG，应用场景如：呈现观众评论、评论互动、频道 Q&A，将会陆续完善其他功能，敬请期待！
@@ -22,6 +24,8 @@ https://bilibili.incircle.dev
 - JSZip
 
 ## Installation & Usage
+
+Requires Node.js `>=22`.
 
 1. Clone or Download the repository (Depending on whether you are using HTTPS or SSH)
 
